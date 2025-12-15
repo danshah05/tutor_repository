@@ -1,0 +1,34 @@
+body  
+{
+    .container 
+    {
+        display: flex;
+    }
+    .content 
+    {
+        flex: 3;
+        padding: 30px;
+        background: white;
+        border-right: 2px solid black;
+    }
+    .sidebar 
+    {
+        flex: 1;
+        padding: 30px;
+        background: grey;
+        border-left: 2px solid black;
+    }
+    .sidebar a 
+    {
+        display: block;           
+        margin-bottom: 230px;     
+        font-weight: bold;
+        color: white;
+        text-decoration: none;
+    }
+
+    .sidebar a:hover 
+    {
+        color: black;
+    }
+        

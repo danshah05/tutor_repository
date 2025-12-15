@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Javascript</title>
+</head>
+<body>
+
+	<iframe src="https://free.timeanddate.com/clock/ia6uv5ba/n122/szw110/szh110/hoc222/hbw6/cf100/hgr0/hcw2/hcd88/fan2/fas20/fdi70/mqc000/mqs3/mql13/mqw4/mqd94/mhc000/mhs3/mhl13/mhw4/mhd94/mmc000/mml5/mmw1/mmd94/hwm2/hhs2/hhb18/hms2/hml80/hmb18/hmr7/hscf09/hss1/hsl90/hsr5" frameborder="0" width="110" height="110"></iframe>
+
+	<p><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31757.35601031311!2d102.268928!3d5.7606144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31b68fe6f50d123f%3A0xaeb67217536d6442!2sUiTM%20Machang!5e0!3m2!1sen!2smy!4v1765179745594!5m2!1sen!2smy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+
+
+	<h2>Javascripts change content</h2>
+	<p id="content1">I am using Javascripts to change this content</p>
+	<button type="button" onclick='document.getElementById("content1").innerHTML="This is my second time sentence. i use Javascripts to change"'>Click Here</button>
+
+	<h2>Javascripts change the style</h2>
+	<p id="stail">I am using Javascripts to change the style of this content</p>
+
+	<script>
+		function myStyle()
+		{
+			document.getElementById("stail").style.fontSize="45px";
+			document.getElementById("stail").style.color="blue";
+			document.getElementById("stail").style.fontFamily="lucida";
+			document.getElementById("stail").style.backgroundColor="yellow";
+		}
+	</script>
+
+	<button type="button" onclick="myStyle()">Click Me</button>
+
+	<h2>Javascripts do Image Manipulation</h2>
+	<script>
+		function mygambar(a)
+		{
+			var pict;
+			if (a==1)
+			{
+				pict="images/bmw.jpg"
+			}
+			else
+			{
+				pict="images/volkswagen.jpg"
+			}
+			document.getElementById('gambar').src=pict;
+		}
+	</script>
+	<img src="images/bmw.jpg" width="250" height="250" id="gambar">
+
+	<p>
+		<button type="button" onclick="mygambar(1)">Gamber A</button>
+		<button type="button" onclick="mygambar(2)">Gambar B</button>
+
+	</p>
+
+	<h2>Alert box</h2>
+	<script>
+		{
+			alert("assalamualaikum.\n welcome to")
+		}
+	</script>
+
+</body>
+</html>n
